@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/electricity-intelligence-platform/main/assets/banner.svg" alt="Electricity Intelligence" width="100%"/></p>
+
 # Electricity Intelligence Platform
 
 **Baseline:** V1.0 · **Status:** Phase 0 — Architecture Freeze and Reality Check · **Next gate:** 🚦 Gate 0
